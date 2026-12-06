@@ -26,6 +26,41 @@ This repository hosts **public Android releases**, product documentation, and sy
 
 ---
 
+## Screenshots
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <img src="assets/screenshots/01-live-map.jpg" width="230" alt="Live Radar Map" /><br/>
+      <sub><strong>Live Radar Map</strong><br/>Real-time ADS-B traffic &amp; airline badges</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/screenshots/02-flight-status.jpg" width="230" alt="Flight Status & Airport Weather" /><br/>
+      <sub><strong>Flight Status &amp; Weather</strong><br/>Live ETA, terminals &amp; airport conditions</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/screenshots/03-flight-journey.jpg" width="230" alt="Flight Journey & Replay" /><br/>
+      <sub><strong>Flight Journey &amp; Replay</strong><br/>Recorded FlightAware track &amp; replay</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="assets/screenshots/04-telemetry-chart.jpg" width="230" alt="Telemetry Chart" /><br/>
+      <sub><strong>Recorded Telemetry</strong><br/>Altitude &amp; ground speed profile</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/screenshots/05-aircraft-info.jpg" width="230" alt="Aircraft Details" /><br/>
+      <sub><strong>Aircraft Info</strong><br/>Airframe photo &amp; route metadata</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/screenshots/06-weather-scene.jpg" width="230" alt="Aviation Weather Scene" /><br/>
+      <sub><strong>Aviation Weather</strong><br/>Airport forecast &amp; animated 3D scenes</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Download (Android)
 
 1. Go to the [**Latest Release**](https://github.com/HarryHoa/AirplaneScope/releases/latest) page.
@@ -58,7 +93,7 @@ flowchart LR
         Queue["BoundedChannel Queue<br/>Async Write-Behind Worker"]
     end
 
-    DB[("TiDB Cloud<br/>Flight History &amp; Users")]
+    DB[("TiDB Cloud<br/>Flight History & Users")]
 
     subgraph Sources["External Data Sources"]
         ADSB["adsb.lol<br/>Live ADS-B Radar"]
@@ -96,20 +131,6 @@ flowchart LR
 | **Mobile Client** | React Native, Expo, TypeScript, MapLibre, NativeWind, Reanimated |
 | **Data Feeds** | adsb.lol (ADS-B), Open-Meteo, Aviation Weather (METAR), FlightAware AeroAPI |
 | **Infrastructure** | Docker, Caddy (Auto-HTTPS), GitHub Actions (CI/CD + GHCR), DigitalOcean |
-
----
-
-## Screenshots
-
-<!-- Add 3-4 mobile screenshots to assets/screenshots/ and uncomment below:
-<p align="center">
-  <img src="assets/screenshots/live-map.png" width="220" alt="Live Radar Map" />
-  <img src="assets/screenshots/flight-detail.png" width="220" alt="Flight Details & Replay" />
-  <img src="assets/screenshots/weather.png" width="220" alt="Aviation Weather" />
-</p>
--->
-
-*Screenshots coming soon — download the [latest Android APK](https://github.com/HarryHoa/AirplaneScope/releases/latest) to try the live app directly.*
 
 ---
 
